@@ -6,188 +6,223 @@
     <title>Submeted-assingent</title>
     <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
 <body >
-     <header class="w-[1250px] m-auto">
-               <h1 class="font-bold p-[15px]">job Application Tracker</h1> 
-        <div class="flex w-[1250px]  m-auto gap-[15px] justify-between">
+     <header class=" w-[1250px] m-auto">
+               <h1 class="point font-bold p-[15px]">job Application Tracker</h1> 
+               
+        <div class="card-all flex w-[1250px]  m-auto gap-[15px] justify-between">
             <div class="w-[350px] h-[150px] border-1 border-solid p-[15px] rounded-sm">
-            <p>Total</p>
-            <p>0</p>
+            <p >Total</p>
+            <p id="total-count" class="font-bold" >0</p>
         </div>
         <div class="w-[350px] h-[150px] border-1 border-solid p-[15px] rounded-sm">
             <P>Interview</P>
-            <p>0</p>
+            <p id="interview-Count" class="text-[green] font-bold">0</p>
         </div>
         <div class="w-[350px] h-[150px] border-1 border-solid p-[15px] rounded-sm">
             <P>Rejected</P>
-            <p>0</p>
+            <p id="Reaject-count" class="text-red-600 font-bold">0</p>
         </div>
         </div>
 
      </header>
     <div class="w-[1250px] border-1 border-solid my-[60px] m-auto"></div>
-
+         <header id="main" class="total-main w-[1250px] m-auto">
          <section class="w-[1250px] m-auto">
-            <p class="font-bold my-[15px]">Available Jobs</p>
-            <div class="gap-[20px]">
-                <button class="btn">All</button>
-                <button class="btn">Interview</button>
-                <button class="btn">Rejected</button>
+            <div class="flex justify-between">
+               <p class="pp font-bold my-[15px]">Available Jobs</p>
+             
+            </div>
+            
+            <div class="buttonn gap-[20px]">
+                <button onclick="AllButton('All')" id="All" class="btn">All</button>
+                <button onclick="AllButton('interview')" id="interview" class="btn">Interview</button>
+                <button onclick="AllButton('Rejected')" id="Rejected" class="btn">Rejected</button>
             </div>
          </section>
+         <section id="filter-section" class="hidden">
+
+         </section>
+
+
+<div id="oll-length" class="all-length" >         
 <main class="w-[1250px] m-auto">
 <div class="card m-auto  bg-base-100 card-xl shadow-sm my-[30px]">
   <div class="card-body">
-    <h2 class="card-title">Mobile First Cord</h2>
-    <p>React Native Developer</p>
-    <p>Remote * Full-time * $175,000</p>
-     <button class="btn w-[150px] h-[60px]">NO APPLIED</button>
-    <p>Bulld cross-plarform mobile application using React Native . Work on produccts used by millions of users workswide</p>
+    <h2 class="text-contant">Mobile First Cord</h2>
+    <p id="ghjj" class="text-1">React Native Developer</p>
+    <p class="text-2">Remote * Full-time * $175,000</p>
+     <button class="btn-1 btn w-[150px] h-[60px]"> </button>
+     <button class="btn-delet w-[150px] h-[60px] relative left-[1000px] bottom-[200px]"><i class="fa-solid fa-trash"></i></button>
+    <p class="text-3">Bulld cross-plarform mobile application using React Native . Work on produccts used by millions of users workswide</p>
     <div>
-             <button class="btn w-[150px] h-[60px] text-[green] border-2 border-[green]">INTERVIEW</button>
+             <button  id="cards" class="btn-2 btn w-[150px] h-[60px] text-[green] border-2 border-[green]">INTERVIEW</button>
              
-             <button class="btn w-[150px] h-[60px] text-[tomato] border-2 border-[tomato]">REJECTED</button>
+             <button class="btn-3 btn w-[150px] h-[60px] text-[tomato] border-2 border-[tomato]">REJECTED</button>
     </div>
 
     
    
   </div>
 </div>
+
 </main>
-<main class="w-[1250px] m-auto">
+
+ <main class="w-[1250px] m-auto">
 <div class="card m-auto  bg-base-100 card-xl shadow-sm my-[30px]">
   <div class="card-body">
-    <h2 class="card-title">Mobile First Cord</h2>
-    <p>React Native Developer</p>
-    <p>Remote * Full-time * $175,000</p>
-     <button class="btn w-[150px] h-[60px]">NO APPLIED</button>
-    <p>Bulld cross-plarform mobile application using React Native . Work on produccts used by millions of users workswide</p>
+    <h2 class="text-contant">Mobile secound Cord 2</h2>
+    <p id="ghjj" class="text-1">React Native Developer</p>
+    <p class="text-2">Remote * Full-time * $175,000</p>
+     <button class="btn-1 btn w-[150px] h-[60px]"> </button>
+      <button class="btn-delet w-[150px] h-[60px] relative left-[1000px] bottom-[200px]"><i class="fa-solid fa-trash"></i></button>
+    <p class="text-3">Bulld cross-plarform mobile application using React Native . Work on produccts used by millions of users workswide</p>
     <div>
-             <button class="btn w-[150px] h-[60px] text-[green] border-2 border-[green]">INTERVIEW</button>
+             <button  id="cards" class="btn-2 btn w-[150px] h-[60px] text-[green] border-2 border-[green]">INTERVIEW</button>
              
-             <button class="btn w-[150px] h-[60px] text-[tomato] border-2 border-[tomato]">REJECTED</button>
+             <button class="btn-3 btn w-[150px] h-[60px] text-[tomato] border-2 border-[tomato]">REJECTED</button>
     </div>
 
     
    
   </div>
 </div>
+
 </main>
 <main class="w-[1250px] m-auto">
 <div class="card m-auto  bg-base-100 card-xl shadow-sm my-[30px]">
   <div class="card-body">
-    <h2 class="card-title">Mobile First Cord</h2>
-    <p>React Native Developer</p>
-    <p>Remote * Full-time * $175,000</p>
-     <button class="btn w-[150px] h-[60px]">NO APPLIED</button>
-    <p>Bulld cross-plarform mobile application using React Native . Work on produccts used by millions of users workswide</p>
+    <h2 class="text-contant">Mobile third Cord 3</h2>
+    <p id="ghjj" class="text-1">React Native Developer</p>
+    <p class="text-2">Remote * Full-time * $175,000</p>
+     <button class="btn-1 btn w-[150px] h-[60px]"> </button>
+      <button class="btn-delet w-[150px] h-[60px] relative left-[1000px] bottom-[200px]"><i class="fa-solid fa-trash"></i></button>
+    <p class="text-3">Bulld cross-plarform mobile application using React Native . Work on produccts used by millions of users workswide</p>
     <div>
-             <button class="btn w-[150px] h-[60px] text-[green] border-2 border-[green]">INTERVIEW</button>
+             <button  id="cards" class="btn-2 btn w-[150px] h-[60px] text-[green] border-2 border-[green]">INTERVIEW</button>
              
-             <button class="btn w-[150px] h-[60px] text-[tomato] border-2 border-[tomato]">REJECTED</button>
+             <button class="btn-3 btn w-[150px] h-[60px] text-[tomato] border-2 border-[tomato]">REJECTED</button>
     </div>
 
     
    
   </div>
 </div>
+
 </main>
 <main class="w-[1250px] m-auto">
 <div class="card m-auto  bg-base-100 card-xl shadow-sm my-[30px]">
   <div class="card-body">
-    <h2 class="card-title">Mobile First Cord</h2>
-    <p>React Native Developer</p>
-    <p>Remote * Full-time * $175,000</p>
-     <button class="btn w-[150px] h-[60px]">NO APPLIED</button>
-    <p>Bulld cross-plarform mobile application using React Native . Work on produccts used by millions of users workswide</p>
+    <h2 class="text-contant">Mobile fourth Cord 4</h2>
+    <p id="ghjj" class="text-1">React Native Developer</p>
+    <p class="text-2">Remote * Full-time * $175,000</p>
+     <button class="btn-1 btn w-[150px] h-[60px]"> </button>
+      <button class="btn-delet w-[150px] h-[60px] relative left-[1000px] bottom-[200px]"><i class="fa-solid fa-trash"></i></button>
+    <p class="text-3">Bulld cross-plarform mobile application using React Native . Work on produccts used by millions of users workswide</p>
     <div>
-             <button class="btn w-[150px] h-[60px] text-[green] border-2 border-[green]">INTERVIEW</button>
+             <button  id="cards" class="btn-2 btn w-[150px] h-[60px] text-[green] border-2 border-[green]">INTERVIEW</button>
              
-             <button class="btn w-[150px] h-[60px] text-[tomato] border-2 border-[tomato]">REJECTED</button>
+             <button class="btn-3 btn w-[150px] h-[60px] text-[tomato] border-2 border-[tomato]">REJECTED</button>
     </div>
 
     
    
   </div>
 </div>
+
 </main>
 <main class="w-[1250px] m-auto">
 <div class="card m-auto  bg-base-100 card-xl shadow-sm my-[30px]">
   <div class="card-body">
-    <h2 class="card-title">Mobile First Cord</h2>
-    <p>React Native Developer</p>
-    <p>Remote * Full-time * $175,000</p>
-     <button class="btn w-[150px] h-[60px]">NO APPLIED</button>
-    <p>Bulld cross-plarform mobile application using React Native . Work on produccts used by millions of users workswide</p>
+    <h2 class="text-contant">Mobile fifth Cord 5</h2>
+    <p id="ghjj" class="text-1">React Native Developer</p>
+    <p class="text-2">Remote * Full-time * $175,000</p>
+     <button class="btn-1 btn w-[150px] h-[60px]"> </button>
+      <button class="btn-delet w-[150px] h-[60px] relative left-[1000px] bottom-[200px]"><i class="fa-solid fa-trash"></i></button>
+    <p class="text-3">Bulld cross-plarform mobile application using React Native . Work on produccts used by millions of users workswide</p>
     <div>
-             <button class="btn w-[150px] h-[60px] text-[green] border-2 border-[green]">INTERVIEW</button>
+             <button  id="cards" class="btn-2 btn w-[150px] h-[60px] text-[green] border-2 border-[green]">INTERVIEW</button>
              
-             <button class="btn w-[150px] h-[60px] text-[tomato] border-2 border-[tomato]">REJECTED</button>
+             <button class="btn-3 btn w-[150px] h-[60px] text-[tomato] border-2 border-[tomato]">REJECTED</button>
     </div>
 
     
    
   </div>
 </div>
+
 </main>
 <main class="w-[1250px] m-auto">
 <div class="card m-auto  bg-base-100 card-xl shadow-sm my-[30px]">
   <div class="card-body">
-    <h2 class="card-title">Mobile First Cord</h2>
-    <p>React Native Developer</p>
-    <p>Remote * Full-time * $175,000</p>
-     <button class="btn w-[150px] h-[60px]">NO APPLIED</button>
-    <p>Bulld cross-plarform mobile application using React Native . Work on produccts used by millions of users workswide</p>
+    <h2 class="text-contant">Mobile six Cord 6</h2>
+    <p id="ghjj" class="text-1">React Native Developer</p>
+    <p class="text-2">Remote * Full-time * $175,000</p>
+     <button class="btn-1 btn w-[150px] h-[60px]"> </button>
+      <button class="btn-delet w-[150px] h-[60px] relative left-[1000px] bottom-[200px]"><i class="fa-solid fa-trash"></i></button>
+    <p class="text-3">Bulld cross-plarform mobile application using React Native . Work on produccts used by millions of users workswide</p>
     <div>
-             <button class="btn w-[150px] h-[60px] text-[green] border-2 border-[green]">INTERVIEW</button>
+             <button  id="cards" class="btn-2 btn w-[150px] h-[60px] text-[green] border-2 border-[green]">INTERVIEW</button>
              
-             <button class="btn w-[150px] h-[60px] text-[tomato] border-2 border-[tomato]">REJECTED</button>
+             <button class="btn-3 btn w-[150px] h-[60px] text-[tomato] border-2 border-[tomato]">REJECTED</button>
     </div>
 
     
    
   </div>
 </div>
+
 </main>
 <main class="w-[1250px] m-auto">
 <div class="card m-auto  bg-base-100 card-xl shadow-sm my-[30px]">
   <div class="card-body">
-    <h2 class="card-title">Mobile First Cord</h2>
-    <p>React Native Developer</p>
-    <p>Remote * Full-time * $175,000</p>
-     <button class="btn w-[150px] h-[60px]">NO APPLIED</button>
-    <p>Bulld cross-plarform mobile application using React Native . Work on produccts used by millions of users workswide</p>
+    <h2 class="text-contant">Mobile seven Cord 7</h2>
+    <p id="ghjj" class="text-1">React Native Developer</p>
+    <p class="text-2">Remote * Full-time * $175,000</p>
+     <button class="btn-1 btn w-[150px] h-[60px]"> </button>
+      <button class="btn-delet w-[150px] h-[60px] relative left-[1000px] bottom-[200px]"><i class="fa-solid fa-trash"></i></button>
+    <p class="text-3">Bulld cross-plarform mobile application using React Native . Work on produccts used by millions of users workswide</p>
     <div>
-             <button class="btn w-[150px] h-[60px] text-[green] border-2 border-[green]">INTERVIEW</button>
+             <button  id="cards" class="btn-2 btn w-[150px] h-[60px] text-[green] border-2 border-[green]">INTERVIEW</button>
              
-             <button class="btn w-[150px] h-[60px] text-[tomato] border-2 border-[tomato]">REJECTED</button>
+             <button class="btn-3 btn w-[150px] h-[60px] text-[tomato] border-2 border-[tomato]">REJECTED</button>
     </div>
 
     
    
   </div>
 </div>
+
 </main>
 <main class="w-[1250px] m-auto">
-<div class="card m-auto  bg-base-100 card-xl shadow-sm my-[30px]">
+<div id="hide" class="card m-auto  bg-base-100 card-xl shadow-sm my-[30px]">
   <div class="card-body">
-    <h2 class="card-title">Mobile First Cord</h2>
-    <p>React Native Developer</p>
-    <p>Remote * Full-time * $175,000</p>
-     <button class="btn w-[150px] h-[60px]">NO APPLIED</button>
-    <p>Bulld cross-plarform mobile application using React Native . Work on produccts used by millions of users workswide</p>
+    <h2 class="text-contant">Mobile eight Cord 8</h2>
+    <p id="ghjj" class="text-1">React Native Developer</p>
+    <p class="text-2">Remote * Full-time * $175,000</p>
+     <button class="btn-1 btn w-[150px] h-[60px]"> </button>
+      <button class="btn-delet w-[150px] h-[60px] relative left-[1000px] bottom-[200px]"> <i class="fa-solid fa-trash"></i></button>
+    <p class="text-3">Bulld cross-plarform mobile application using React Native . Work on produccts used by millions of users workswide</p>
     <div>
-             <button class="btn w-[150px] h-[60px] text-[green] border-2 border-[green]">INTERVIEW</button>
+             <button  id="cards" class="btn-2 btn w-[150px] h-[60px] text-[green] border-2 border-[green]">INTERVIEW</button>
              
-             <button class="btn w-[150px] h-[60px] text-[tomato] border-2 border-[tomato]">REJECTED</button>
+             <button class="btn-3 btn w-[150px] h-[60px] text-[tomato] border-2 border-[tomato]">REJECTED</button>
     </div>
 
-    
+  
    
   </div>
 </div>
+
 </main>
-<script></script>
+
+
+</div>
+</header>
+
+ <script src="hero.js"></script>
 </body>
 </html>
