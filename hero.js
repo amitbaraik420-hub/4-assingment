@@ -3,8 +3,9 @@ let InteviewCount = document.getElementById("interview-Count")
 let Reajecrcount = document.getElementById("Reaject-count")
 let InteviewArry = [];
 let RejectArray = [];
-const stastus = "all"
-
+let countViewDispy = document.getElementById("current-view-count");
+let totaljobscount = document.getElementById("total-jobs-count")
+let stastus = "All"
 
 
 let olength = document.getElementById("oll-length");
@@ -12,16 +13,26 @@ let olength = document.getElementById("oll-length");
 
 
 let allselaction = () => {
-    totalCount.innerText = olength.children.length;
+   let totaljobs = olength.children.length;
+    totalCount.innerText = totaljobs;
     InteviewCount.innerText = InteviewArry.length
     Reajecrcount.innerText = RejectArray.length
+    totaljobscount.innerText = totaljobs;
+    if(stastus === "All"){
+      countViewDispy.innerText = totaljobs;
+    }else if(stastus === "interview"){
+      countViewDispy.innerText = InteviewArry.length;    
+    }else if(stastus === "Rejected"){
+      countViewDispy.innerText = RejectArray.length;
+    }
 }
-allselaction();
+
 
 let allbutton = document.getElementById("All")
 let inteviewbutton = document.getElementById("interview")
 let rejectbutton = document.getElementById("Rejected")
 let AllButton = (id) => {
+      stastus = id;
      allbutton.classList.remove("bg-blue-600","text-white")
      inteviewbutton.classList.remove("bg-blue-600","text-white")
      rejectbutton.classList.remove("bg-blue-600","text-white")
@@ -32,7 +43,7 @@ let AllButton = (id) => {
      rejectbutton.classList.add("bg-gray-300","text-black")
 
      const selcted = document.getElementById(id);
-    //  stastus = id;
+    
      selcted.classList.remove("bg-gray-300","text-black")
      selcted.classList.add("bg-blue-600","text-white")
 
@@ -50,6 +61,7 @@ let AllButton = (id) => {
        filtersection.classList.remove("hidden")
         interviewlis();
       }
+      allselaction();
 }
 // AllButton();
 
